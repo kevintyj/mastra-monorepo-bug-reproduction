@@ -1,0 +1,27 @@
+{
+	"name": "@repo/ai",
+	"type": "module",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"default": "./src/index.ts"
+		}
+	},
+	"scripts": {
+		"dev": "bun run dev.ts",
+		"check-types": "tsc -b"
+	},
+	"devDependencies": {
+		"@types/bun": "catalog:"
+	},
+	"peerDependencies": {
+		"typescript": "^5"
+	},
+	"dependencies": {
+		"@repo/wrapper": "workspace:*",
+		"@mastra/core": "alpha",
+		"@mastra/memory": "alpha",
+		"zod": "catalog:"
+	}
+}
+

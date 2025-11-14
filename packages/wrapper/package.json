@@ -1,0 +1,13 @@
+{
+	"name": "@repo/wrapper",
+	"type": "module",
+	"exports": {
+		".": {
+			"default": "./src/index.ts"
+		}
+	},
+	"dependencies": {
+		"@repo/queue": "workspace:*"
+	}
+}
+

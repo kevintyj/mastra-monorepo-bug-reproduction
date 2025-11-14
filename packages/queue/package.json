@@ -1,0 +1,20 @@
+{
+	"name": "@repo/queue",
+	"type": "module",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"default": "./src/index.ts"
+		},
+		"./handlers": {
+			"types": "./dist/handlers/index.d.ts",
+			"default": "./src/handlers/index.ts"
+		}
+	},
+	"scripts": {
+		"build": "tsc"
+	},
+	"peerDependencies": {
+		"typescript": "^5"
+	}
+}

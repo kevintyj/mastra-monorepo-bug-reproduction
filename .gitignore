@@ -1,0 +1,8 @@
+node_modules
+dist
+.turbo
+.mastra
+*.log
+.env
+.DS_Store
+
